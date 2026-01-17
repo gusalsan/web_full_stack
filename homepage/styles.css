@@ -1,0 +1,74 @@
+/* General styles */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #f8f9fa; /* Light gray background for contrast */
+    color: #212529;
+}
+
+/* Header */
+.header {
+    background-color: #477bff; /* Blue inspired by Celta de Vigo */
+    color: white;
+    padding: 2rem 1rem;
+}
+
+/* Profile image */
+.profile-img {
+    max-width: 200px;
+    border: 3px solid #477bff; /* Blue border matching the header */
+    border-radius: 50%; /* Circular image */
+}
+
+/* Sections */
+.section {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Soft shadow */
+    margin-bottom: 20px;
+}
+
+.section:hover {
+    background-color: #f5f5f5; /* Smooth color change on hover */
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Headings within sections */
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    color: #477bff;
+    text-align: center;
+}
+
+/* Horizontal line */
+hr {
+    border: 1px solid #ccc;
+    margin: 20px 0;
+}
+
+/* Interest list */
+.list-group-item {
+    font-size: 1.1rem;
+    border: none; /* Remove default Bootstrap borders */
+}
+
+/* Feedback */
+.feedback {
+    font-size: 1.2rem;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* Buttons */
+.btn {
+    font-family: 'Montserrat', sans-serif;
+    transition: background-color 0.3s ease-in-out;
+}
+
+/* Footer */
+footer {
+    background-color: #477bff;
+    color: white;
+    padding: 1rem;
+    font-size: 1rem;
+}

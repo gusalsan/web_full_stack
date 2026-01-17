@@ -1,0 +1,22 @@
+{% extends "layout.html" %}
+
+{% block title %}
+    Quoted
+{% endblock %}
+
+{% block main %}
+    <div class="container text-center">
+        <h2 class="mb-4">Stock Quote</h2>
+        <div class="card mx-auto" style="max-width: 500px;">
+            <div class="card-body">
+                <h4 class="card-title">A share of {{ name }} ({{ symbol }}) costs ${{ price }}</h4>
+                <div class="card-text">
+                    <p><strong>Symbol:</strong> {{ symbol }}</p>
+                    <p><strong>Name:</strong> {{ name }}</p>
+                    <p><strong>Price:</strong> ${{ price }}</p>
+                </div>
+                <a href="/" class="btn btn-secondary mt-3">Back to Home</a>
+            </div>
+        </div>
+    </div>
+{% endblock %}
